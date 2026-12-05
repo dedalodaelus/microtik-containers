@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.2.0](https://github.com/dedalodaelus/microtik-containers/compare/nut-v0.1.0...nut-v0.2.0) (2026-12-05)
+
+
+### Features
+
+* **buildroot:** update Buildroot to 2026.11 ([0d485da](https://github.com/dedalodaelus/microtik-containers/commit/0d485da36cd8b0aef711115b3c47ad5d8ab3613b))
+
 ## 0.1.0 (2026-11-18)
 
 
